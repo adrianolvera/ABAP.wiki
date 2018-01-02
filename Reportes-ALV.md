@@ -27,3 +27,9 @@ Reportes utilizados para mostrar una cabecera y items, por ejemplo una orden de 
 
 # Interactive Reports
 
+A continuación se detallan algunos elementos interactivos que pueden ser agregados al reporte ALV.
+
+Status.
+
+Es posible pasar una rutina hecha por nosotros mismos, en el parametro I_CALLBACK_USER_COMMAND.
+
