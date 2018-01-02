@@ -10,8 +10,15 @@ List display--> Usando el módulo de funciones REUSE_ALV_LIST_DISPLAY
 Grid display--> Usando el módulo de funciones REUSE_ALV_GRID_DISPLAY
 
 Block reports
-Permite mostrar datos de múltiples tablas internas en la salida del reporte, es decir mostrar múltiples salidas del reporte en una sola pantalla. Los módulos de funciones utilizados son REUSE_ALV_BLOCK_LIST_INIT, REUSE_ALV_BLOCK_LIST_APPEND, y 
-REUSE_ALV_BLOCK_LIST_DISPLAY. 
+Permite mostrar datos de múltiples tablas internas en la salida del reporte, es decir mostrar múltiples salidas del reporte en una sola pantalla. Los módulos de funciones utilizados son 
+REUSE_ALV_BLOCK_LIST_INIT --> Módulo de funciones utilizado para inicializar el bloque y establecer el SAP GUI Status.
+REUSE_ALV_BLOCK_LIST_APPEND --> Módulo de funciones usado para agregar una lista a un bloque, es llamado cada que una tabla interna necesita ser agregada a la salida.
+REUSE_ALV_BLOCK_LIST_DISPLAY.--> Usado para mostrar el bloque.
+
 
 Hierarchical reports
-Reportes utilizados para mostrar una cabecera y items, por ejemplo una orden de venta y sus correspondientes items. El módulo de funciones utilizado es REUSE_ALV_HIERSEQ_LIST_DISPLAY. La cabecera y los items deben tener una llave común.
+Reportes utilizados para mostrar una cabecera y items, por ejemplo una orden de venta y sus correspondientes items. El módulo de funciones utilizado es REUSE_ALV_HIERSEQ_LIST_DISPLAY. La cabecera y los items deben tener una llave común, esto para identificar la relación de registros entre la cabecera y los items; ésta llave debe ser del tipo SLIS_KEYINFO_ALV, usando los campos header01 e item01.
+Ejemplo: 
+DATA key_info TYPE SLIS_KEYINFO_ALV .
+key_info-headerOl = 'VBELN'.
+key_info-itemOl = 'VBELN'.
