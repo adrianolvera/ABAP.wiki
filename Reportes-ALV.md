@@ -1,6 +1,8 @@
 SAP proporciona varios módulos de funciones en la libreria "Reuse library" para mostrar reportes de salida.
 Los módulos de funciones en ésta librería requieren pasar ciertos componentes para preparar la salida, básicamente una tabla interna y un catálogo el cual definirá la estructura de salida del alv.
 
+La tabla interna del catálogo se debe crear del tipo SLIS_T_FIELDCAT_ALV el cual pertenece al type group SLIS. Como mínimo los elementos del catalogo que deben ser utilizados son: fieldname, tabname, col_pos y seltext_s,seltext_l, seltext_m.
+
 Con "reuse library" es posible crear "Simple reports", "Block reports" y "Hierarchical reports".
 
 Simple Reports. 
