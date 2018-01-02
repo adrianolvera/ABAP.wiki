@@ -1,3 +1,5 @@
+# ALV REPORTS
+
 SAP proporciona varios módulos de funciones en la libreria "Reuse library" para mostrar reportes de salida.
 Los módulos de funciones en ésta librería requieren pasar ciertos componentes para preparar la salida, básicamente una tabla interna y un catálogo el cual definirá la estructura de salida del alv.
 
@@ -22,3 +24,6 @@ Ejemplo:
 DATA key_info TYPE SLIS_KEYINFO_ALV .
 key_info-headerOl = 'VBELN'.
 key_info-itemOl = 'VBELN'.
+
+# Interactive Reports
+
