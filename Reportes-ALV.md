@@ -1,4 +1,4 @@
-> # ALV REPORTS
+# ALV REPORTS
 
 SAP proporciona varios módulos de funciones en la libreria "Reuse library" para mostrar reportes de salida.
 Los módulos de funciones en ésta librería requieren pasar ciertos componentes para preparar la salida, básicamente una tabla interna y un catálogo el cual definirá la estructura de salida del alv.
@@ -21,9 +21,9 @@ Permite mostrar datos de múltiples tablas internas en la salida del reporte, es
 ## Hierarchical reports
 Reportes utilizados para mostrar una cabecera y items, por ejemplo una orden de venta y sus correspondientes items. El módulo de funciones utilizado es REUSE_ALV_HIERSEQ_LIST_DISPLAY. La cabecera y los items deben tener una llave común, esto para identificar la relación de registros entre la cabecera y los items; ésta llave debe ser del tipo SLIS_KEYINFO_ALV, usando los campos header01 e item01.
  Ejemplo: 
- DATA key_info TYPE SLIS_KEYINFO_ALV .
- key_info-headerOl = 'VBELN'.
- key_info-itemOl = 'VBELN'.
+ `DATA key_info TYPE SLIS_KEYINFO_ALV .`
+ `key_info-headerOl = 'VBELN'.`
+ `key_info-itemOl = 'VBELN'.`
 
 # Interactive Reports
 
