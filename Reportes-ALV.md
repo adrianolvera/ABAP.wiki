@@ -33,3 +33,14 @@ Status.
 
 Es posible pasar una rutina hecha por nosotros mismos, en el parametro I_CALLBACK_USER_COMMAND.
 
+# Reportes ALV usando Control Framework
+
+# ALV Object Model
+
+SAP Netweaver 2004 lanza ALV Object Model, el cual proporciona una implementación puramente orientada a objetos, y proporciona 3 tipos de alv, los cuales cuentan con sus respectivas clases.
+
+
+
+Tabular -> Muestra la salida en 2 dimensiones con el formato de grid. hierarchiel y tree model.
+
+
